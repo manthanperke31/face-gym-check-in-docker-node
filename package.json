@@ -1,0 +1,12 @@
+{
+  "name": "gym_membership_check_in_linux_docker_nodejs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gym Membership Face Check-In starter using the FaceOnLive SDK",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1"
+  }
+}
